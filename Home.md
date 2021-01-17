@@ -9,5 +9,5 @@ Google Drive poleg spletnega mesta ponuja tudi aplikacije z zmogljivostmi brez p
 * ustvarjanje datotek
 * dodajanje datotek
 * nalaganje datotek
-* **In še mnogo več!** Prenesi si Google Drive na [tej povezavi](https://www.google.com/intl/sl_ALL/drive/).
+* **In še mnogo več!** Prenesi si Google Drive na [tej povezavi](https://www.google.com/intl/sl_ALL/drive/).* 
 ![](https://ssl.gstatic.com/images/branding/product/2x/hh_drive_96dp.png)
